@@ -80,7 +80,7 @@ int main()
 
 
 //判断素数
-#include<stdio.h>
+/*#include<stdio.h>
 int main()
 {
 	int n,m;
@@ -109,7 +109,11 @@ int main()
 	}
 	
 	return 0;
-}
+}*/
+
+
+
+//水仙花数
 
 
 
